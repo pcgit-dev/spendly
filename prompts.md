@@ -21,5 +21,13 @@ Get /privacy renders @templates/privacy.html
 3. Create @templates/privacy.html with generic privacy policy with the content appropriate for an personell expense tracking app. Include sections like : Data we collect,How we use your data ,Data Storage,Third party services and contact us .
 4. Update 
 Privacy Policcy footer link href from "#" to "/privacy" in @base.html
+5. Make sure the apperance looks like website theme
+
+I have attached screnshot for updated spendly hero section design shared by design team .
+
+Modify only hero section  in @templates/landing.html and @static/css/style.css
+
+
+Add Modal to @templates/landing.html
 
 
